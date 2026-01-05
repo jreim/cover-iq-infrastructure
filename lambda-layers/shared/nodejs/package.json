@@ -1,0 +1,9 @@
+{
+  "name": "cover-iq-shared-layer",
+  "version": "1.0.0",
+  "dependencies": {
+    "aws-sdk": "^2.1490.0",
+    "pg": "^8.11.3",
+    "stripe": "^14.7.0"
+  }
+}
